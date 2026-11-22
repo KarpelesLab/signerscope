@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Ledger Implant Detector: integrated TEM cell (CONCEPT)")
+		(title "SignerScope: integrated TEM cell (CONCEPT)")
 		(rev "0.3")
-		(company "github.com/KarpelesLab/ledger_implant_detector")
+		(company "github.com/KarpelesLab/signerscope")
 		(comment 1 "CONCEPT DESIGN - NOT YET BUILT OR VALIDATED")
 		(comment 2 "Stackup: JLC04161H-7628 (4L 1.6mm)")
 	)
@@ -21483,7 +21483,7 @@
 			)
 		)
 	)
-	(gr_text "github.com/KarpelesLab/ledger_implant_detector"
+	(gr_text "github.com/KarpelesLab/signerscope"
 		(at 150 208 0)
 		(layer "F.SilkS")
 		(uuid "2291d207-94e4-46d7-b901-6770b921831f")

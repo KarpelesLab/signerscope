@@ -22,10 +22,10 @@ ELECTRODES = {1: ('U1', 0), 5: ('U1', 1), 6: ('U1', 2), 2: ('U1', 3),
 
 
 def gen():
-    sch = Schematic(NAME, 'Ledger Implant Detector (CONCEPT)', '0.1',
+    sch = Schematic(NAME, 'SignerScope (CONCEPT)', '0.1',
                     {'lid': os.path.join(ROOT, 'hardware', 'lib', 'lid.kicad_sym')},
                     comments=('CONCEPT DESIGN - NOT YET BUILT OR VALIDATED',
-                              'https://github.com/KarpelesLab/ledger_implant_detector'))
+                              'https://github.com/KarpelesLab/signerscope'))
 
     def R(ref, val, x, y, a, b, **kw):
         sch.add(ref, 'Device:R', val, x, y, {'1': a, '2': b}, rot=90, footprint=R0603, **kw)
@@ -160,9 +160,9 @@ def project_files():
             json.dump({'meta': {'filename': NAME + '.kicad_pro', 'version': 3},
                        'sheets': [], 'boards': [], 'text_variables': {}}, f, indent=2)
     with open(os.path.join(PRJ, 'sym-lib-table'), 'w') as f:
-        f.write('(sym_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.kicad_sym")(options "")(descr "Ledger implant detector project library"))\n)\n')
+        f.write('(sym_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.kicad_sym")(options "")(descr "SignerScope project library"))\n)\n')
     with open(os.path.join(PRJ, 'fp-lib-table'), 'w') as f:
-        f.write('(fp_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "Ledger implant detector project footprints"))\n)\n')
+        f.write('(fp_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "SignerScope project footprints"))\n)\n')
 
 
 if __name__ == '__main__':

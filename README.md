@@ -1,4 +1,6 @@
-# Ledger Implant Detector
+# SignerScope
+
+Homepage: <https://www.signerscope.com/>
 
 > **⚠️ STATUS: PROTOTYPE, NOT VALIDATED**
 >

@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Implant detector RF fixture: open TEM cell, ramp (order 2+)")
+		(title "SignerScope RF fixture: open TEM cell, ramp (order 2+)")
 		(rev "0.1 (concept)")
-		(company "github.com/KarpelesLab/ledger_implant_detector")
+		(company "github.com/KarpelesLab/signerscope")
 	)
 	(layers
 		(0 "F.Cu" signal)

@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Implant detector RF fixture: slot line (coplanar strips)")
+		(title "SignerScope RF fixture: slot line (coplanar strips)")
 		(rev "0.1 (concept)")
-		(company "github.com/KarpelesLab/ledger_implant_detector")
+		(company "github.com/KarpelesLab/signerscope")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -2840,7 +2840,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "github.com/KarpelesLab/ledger_implant_detector"
+	(gr_text "github.com/KarpelesLab/signerscope"
 		(at 150 170.2 0)
 		(layer "B.SilkS")
 		(uuid "414b8379-91af-4e50-ba0a-2a4f142d7df9")

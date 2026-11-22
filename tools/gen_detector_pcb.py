@@ -329,7 +329,7 @@ def build():
     board = pcbnew.BOARD()
     setup_rules(board)
     tb = board.GetTitleBlock()
-    tb.SetTitle('Ledger Implant Detector (CONCEPT)')
+    tb.SetTitle('SignerScope (CONCEPT)')
     tb.SetRevision('0.1')
     tb.SetDate('2026-10-18')
     tb.SetComment(0, 'CONCEPT DESIGN - NOT YET BUILT OR VALIDATED')
@@ -471,9 +471,9 @@ def build():
 
     # silkscreen
     S = pcbnew.F_SilkS
-    text(board, 'IMPLANT DETECTOR rev0.1 - CONCEPT, UNTESTED', 48.0, 39.0, pcbnew.B_SilkS, 0.8, 0.12, mirror=True)
-    text(board, 'github.com/KarpelesLab/ledger_implant_detector', 48.0, 1.9, pcbnew.B_SilkS, 0.8, 0.12, mirror=True)
-    text(board, 'LEDGER IMPLANT DETECTOR  rev0.1 CONCEPT', 48.0, 39.0, S, 0.8, 0.12)
+    text(board, 'SIGNERSCOPE rev0.1 - CONCEPT, UNTESTED', 48.0, 39.0, pcbnew.B_SilkS, 0.8, 0.12, mirror=True)
+    text(board, 'github.com/KarpelesLab/signerscope', 48.0, 1.9, pcbnew.B_SilkS, 0.8, 0.12, mirror=True)
+    text(board, 'SIGNERSCOPE  rev0.1 CONCEPT', 48.0, 39.0, S, 0.8, 0.12)
     for e in ELECTRODES:
         ex, ey = el_center(e)
         text(board, 'E%d' % e, ex, ey, pcbnew.B_SilkS, 2.0, 0.3, mirror=True)

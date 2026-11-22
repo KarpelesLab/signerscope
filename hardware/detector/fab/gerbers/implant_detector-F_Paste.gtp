@@ -1,12 +1,12 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,10.0.3*%
-%TF.CreationDate,2026-10-18T11:38:48+09:00*%
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.7*%
+%TF.CreationDate,2026-11-23T04:39:33+09:00*%
 %TF.ProjectId,implant_detector,696d706c-616e-4745-9f64-65746563746f,0.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Paste,Top*%
 %TF.FilePolarity,Positive*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.3) date 2026-10-18 11:38:48*
+G04 Created by KiCad (PCBNEW 10.0.7) date 2026-11-23 04:39:33*
 %MOMM*%
 %LPD*%
 G01*

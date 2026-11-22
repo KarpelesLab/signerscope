@@ -28,7 +28,7 @@ KIFP = '/usr/share/kicad/footprints'
 SMA_FP = ('Connector_Coaxial', 'SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount')
 OX, OY = 150.0, 150.0
 REV = 'rev 0.1 CONCEPT - not validated'
-REPO = 'github.com/KarpelesLab/ledger_implant_detector'
+REPO = 'github.com/KarpelesLab/signerscope'
 
 # ---- shared geometry (mirrors sim/fixtures_fdtd.py) --------------------------------
 SLOT = dict(gap=90.0, strip=25.0, straight=45.0, taper_end=95.0, tip_w=10.0, board=(75.0, 100.0))
@@ -276,7 +276,7 @@ def slot_strip(sign):
 def build_slot():
     c = SLOT
     bx, by = c['board']
-    bd = Board('slot', 'Implant detector RF fixture: slot line (coplanar strips)')
+    bd = Board('slot', 'SignerScope RF fixture: slot line (coplanar strips)')
     bd.outline(rounded(-bx, -by, bx, by, 4.0))
     y2 = c['taper_end']
     pad_y = by - 2.6                          # SMA centre pad centre (board edge at local -2.6)
@@ -342,7 +342,7 @@ def build_tem_base():
     bx, by = c['base']
     hl = c['length'] / 2
     # the landing lines end open on purpose: the ramp tip is soldered onto them
-    bd = Board('tem_base', 'Implant detector RF fixture: open TEM cell, base', ignore=('track_dangling',))
+    bd = Board('tem_base', 'SignerScope RF fixture: open TEM cell, base', ignore=('track_dangling',))
     bd.outline(rounded(-bx, -by, bx, by, 4.0))
     land0 = ramp_tip_y(max(TEM_H)) - 3.0
     pad_y = by - 2.6
@@ -403,7 +403,7 @@ def build_tem_base():
 def build_tem_plate():
     c = TEM
     w2, hl = c['w'] / 2, c['length'] / 2
-    bd = Board('tem_plate', 'Implant detector RF fixture: open TEM cell, septum plate', ignore=('isolated_copper',))
+    bd = Board('tem_plate', 'SignerScope RF fixture: open TEM cell, septum plate', ignore=('isolated_copper',))
     bd.outline(rect(-w2, -hl, w2, hl))
     bd.zone([pcbnew.F_Cu, pcbnew.B_Cu], rect(-w2, -hl, w2, hl), 'SEPTUM', clearance=0.3)
     for n, (x, y) in enumerate(TEM_PLATE_HOLES):
@@ -430,7 +430,7 @@ def ramp_outline():
 
 def build_tem_ramp():
     c = TEM
-    bd = Board('tem_ramp', 'Implant detector RF fixture: open TEM cell, ramp (order 2+)', ignore=('isolated_copper',))
+    bd = Board('tem_ramp', 'SignerScope RF fixture: open TEM cell, ramp (order 2+)', ignore=('isolated_copper',))
     pts = ramp_outline()
     bd.outline(pts)
     inset = [(x * 0.997, y) for x, y in pts]
@@ -454,7 +454,7 @@ def build_tem_ramp():
 
 
 def build_carrier():
-    bd = Board('carrier', 'Implant detector RF fixture: wallet carrier plate (no copper)')
+    bd = Board('carrier', 'SignerScope RF fixture: wallet carrier plate (no copper)')
     bd.outline(rounded(-66, -58, 66, 58, 4.0))
     for n, (x, y) in enumerate(SLOT_CARRIER_HOLES):
         bd.hole('H%d' % (n + 1), x, y)

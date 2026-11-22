@@ -8,9 +8,9 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "Implant detector RF fixture: open TEM cell, base")
+		(title "SignerScope RF fixture: open TEM cell, base")
 		(rev "0.1 (concept)")
-		(company "github.com/KarpelesLab/ledger_implant_detector")
+		(company "github.com/KarpelesLab/signerscope")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -2818,7 +2818,7 @@
 			)
 		)
 	)
-	(gr_text "github.com/KarpelesLab/ledger_implant_detector"
+	(gr_text "github.com/KarpelesLab/signerscope"
 		(at 150 216 0)
 		(layer "F.SilkS")
 		(uuid "8c48ba76-a119-4589-8d1c-fd30914502f6")

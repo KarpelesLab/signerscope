@@ -1,4 +1,4 @@
 (fp_lib_table
   (version 7)
-  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "Ledger implant detector project footprints"))
+  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "SignerScope project footprints"))
 )

@@ -22,10 +22,10 @@ TP = 'TestPoint:TestPoint_Pad_D1.5mm'
 
 
 def gen():
-    sch = Schematic(NAME, 'Ledger Implant Detector: integrated TEM cell (CONCEPT)', '0.3',
+    sch = Schematic(NAME, 'SignerScope: integrated TEM cell (CONCEPT)', '0.3',
                     {'lid': os.path.join(ROOT, 'hardware', 'lib', 'lid.kicad_sym')}, paper='A1',
                     comments=('CONCEPT DESIGN - NOT YET BUILT OR VALIDATED',
-                              'https://github.com/KarpelesLab/ledger_implant_detector'))
+                              'https://github.com/KarpelesLab/signerscope'))
 
     column = {}
 
@@ -208,9 +208,9 @@ def project_files():
                        'erc': {'rule_severities': {'pin_to_pin': 'warning'}},
                        'sheets': [], 'boards': [], 'text_variables': {}}, f, indent=2)
     with open(os.path.join(PRJ, 'sym-lib-table'), 'w') as f:
-        f.write('(sym_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.kicad_sym")(options "")(descr "Ledger implant detector project library"))\n)\n')
+        f.write('(sym_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.kicad_sym")(options "")(descr "SignerScope project library"))\n)\n')
     with open(os.path.join(PRJ, 'fp-lib-table'), 'w') as f:
-        f.write('(fp_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "Ledger implant detector project footprints"))\n)\n')
+        f.write('(fp_lib_table\n  (version 7)\n  (lib (name "lid")(type "KiCad")(uri "${KIPRJMOD}/../lib/lid.pretty")(options "")(descr "SignerScope project footprints"))\n)\n')
 
 
 if __name__ == '__main__':

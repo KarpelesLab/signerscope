@@ -160,7 +160,7 @@ class B:
         for pat in ('VBUS', '/VBUS', '+3V3', '/+3V3', '/+5VA', '+5VA'):     # the analog 3.3 V rail has to reach fine pitch pins
             ns.SetNetclassPatternAssignment(pat, 'Power')
         tb = b.GetTitleBlock()
-        tb.SetTitle('Ledger Implant Detector: integrated TEM cell (CONCEPT)')
+        tb.SetTitle('SignerScope: integrated TEM cell (CONCEPT)')
         tb.SetRevision('0.3')
         tb.SetCompany(gf.REPO)
         tb.SetComment(0, 'CONCEPT DESIGN - NOT YET BUILT OR VALIDATED')

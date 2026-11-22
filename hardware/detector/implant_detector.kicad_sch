@@ -5,11 +5,11 @@
 	(uuid "5d0b0f92-b61c-57e8-a487-81fd4e79e154")
 	(paper "A3")
 	(title_block
-		(title "Ledger Implant Detector (CONCEPT)")
+		(title "SignerScope (CONCEPT)")
 		(date "2026-10-18")
 		(rev "0.1")
 		(comment 1 "CONCEPT DESIGN - NOT YET BUILT OR VALIDATED")
-		(comment 2 "https://github.com/KarpelesLab/ledger_implant_detector")
+		(comment 2 "https://github.com/KarpelesLab/signerscope")
 	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
