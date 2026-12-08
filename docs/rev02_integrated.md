@@ -336,7 +336,8 @@ ADIsimPLL if the lock is slow or unstable.
 
 Bench tests on the rev 0.2 boards (2026-11-17) ruled out the cell, leakage and U3's soldering for the
 1.4 GHz notch. It moves with neither power level nor cell, and a NanoVNA driving the detector directly
-shows no deep notch. Rev 0.2 left the small parts round U2 and U3 to a greedy placer that kept 2.8 mm
+shows no deep notch (how that test was wired and what it read was not recorded; see
+[board_em.md](board_em.md)). Rev 0.2 left the small parts round U2 and U3 to a greedy placer that kept 2.8 mm
 clear of the chips for the router. They landed 7-35 mm from their pins, and the router wired RFOUTA-
 through 45 mm to its pull-up and termination, and INLO through 22 mm to its decoupling. Both stubs
 are long enough to resonate in the band, so they were the main suspects. An openEMS model of both

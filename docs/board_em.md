@@ -38,7 +38,10 @@ enough to cut the output: the pin sees a smooth 30-60 ohm. Rev 0.3 is smoother s
 a cancellation between INHI and INLO inside the AD8318. The detector's input impedance stays smooth
 (S11 about -16 dB at 1.4 GHz in the model), so a reflection measurement can't see it. Only the
 AD8318's output can. If that test read the AD8318 while a NanoVNA was the source, the model and the
-test disagree, and the test wins.
+test disagree, and the test wins. How the 2026-11-17 test was wired and what it read was not recorded, so it
+needs repeating: NanoVNA CH0 as a CW source into the detector's input (RX_A), the board's `adc`
+command reading the AD8318, stepping across 1.2-1.7 GHz. The model predicts a dip of 15 dB or more
+near 1.4 GHz on rev 0.2.
 
 **Output B is a usable reference.** J5 has no notch on either board, so with the bring-up firmware's
 `out b` (fixed in this commit: AUX output enable is DB8, not DB9) J5 shows whether the synthesizer's
