@@ -91,7 +91,8 @@ bool adf4351_set(uint64_t f_hz, int power, adf4351_cfg_t *out) {
          | (dsel << 20)
          | ((uint32_t)BS_DIV << 12)
          | (1u << 10)               // mute till lock detect
-         | (out_b ? (1u << 9) | ((uint32_t)power << 6) : 0)  // aux output RFB -> J5 U.FL (divided, like A)
+         // aux output RFB -> J5 U.FL: DB8 enables it, DB9 = 0 selects the divided output (1 would be the VCO)
+         | (out_b ? (1u << 8) | ((uint32_t)power << 6) : 0)
          | (out_b ? 0 : (1u << 5))  // RF out A -> cell
          | ((uint32_t)power << 3) | 4;
     r[5] = (1u << 22)               // LD pin: digital lock detect

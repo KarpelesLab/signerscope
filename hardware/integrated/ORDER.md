@@ -1,8 +1,9 @@
 # Ordering the integrated TEM cell from JLCPCB (rev 0.3, concept)
 
 The files here are **rev 0.3, not yet built**. Rev 0.2 (5 boards, 2026-11) works, but has a
-12-15 dB notch around 1.4 GHz. The most likely cause (not yet confirmed) is the ADF4351's RFOUTA-
-termination, wired through 45 mm of trace, and the AD8318's INLO decoupling, 22 mm away. Rev 0.3 places and wires those parts
+12-15 dB notch around 1.4 GHz. An openEMS model of both layouts ([board_em.md](../../docs/board_em.md))
+reproduces it from the AD8318's INLO decoupling, 22 mm from its pin, and shows rev 0.3 flat; the
+ADF4351's RFOUTA- termination, wired through 45 mm of trace, was the other suspect and is cleared. Rev 0.3 places and wires those parts
 by hand at the pins (`rf_terminations()` in `tools/gen_integrated_pcb.py`), so the rest of the board
 is re-routed too. A review of that layout found the same kind of fault elsewhere, so rev 0.3 also:
 

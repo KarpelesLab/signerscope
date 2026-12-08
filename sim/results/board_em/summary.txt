@@ -1,0 +1,10 @@
+r02 det Rin 300: |Vd| -41.2..-9.5 dB in 0.6-2.2 GHz, notch 19.6 dB at 1.47 GHz
+r02 det Rin 1000: |Vd| -39.8..-2.9 dB in 0.6-2.2 GHz, notch 19.5 dB at 1.47 GHz
+r02 det Rin 3000: |Vd| -39.7..1.0 dB in 0.6-2.2 GHz, notch 19.6 dB at 1.47 GHz
+r03 det Rin 300: |Vd| -12.9..-10.0 dB in 0.6-2.2 GHz, notch 0.0 dB at 0.60 GHz
+r03 det Rin 1000: |Vd| -12.5..-8.9 dB in 0.6-2.2 GHz, notch 0.0 dB at 0.60 GHz
+r03 det Rin 3000: |Vd| -12.3..-8.5 dB in 0.6-2.2 GHz, notch 0.0 dB at 0.60 GHz
+r02 srcA: output -29.1..-25.4 dBm in 0.6-2.2 GHz (1 mA diff), notch 0.2 dB at 2.12 GHz
+r03 srcA: output -29.0..-26.6 dBm in 0.6-2.2 GHz (1 mA diff), notch 0.1 dB at 0.66 GHz
+r02 srcB: output -19.0..-16.7 dBm in 0.6-2.2 GHz (1 mA diff), notch 0.1 dB at 1.93 GHz
+r03 srcB: output -18.2..-12.4 dBm in 0.6-2.2 GHz (1 mA diff), notch 0.0 dB at 0.60 GHz

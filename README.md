@@ -6,7 +6,8 @@ Homepage: <https://www.signerscope.com/>
 >
 > Rev 0.2 of the integrated board has been built (5 boards, 2026-11) and its blocks work, but it
 > has a ~12 dB notch around 1.4 GHz that has to be fixed before it can run the detection rule.
-> Rev 0.3 fixes the most likely cause and is generated but not built. The detection rule itself
+> An openEMS model of both layouts puts the notch in the detector's INLO decoupling, which rev 0.3
+> fixes ([board_em.md](docs/board_em.md)); rev 0.3 is generated but not built. The detection rule itself
 > rests on **one genuine and one tampered Nano X**. Do not rely on this device to declare a wallet
 > "clean" until it has been characterised on many more units and this banner has been removed.
 
@@ -83,7 +84,7 @@ Ordering steps: [hardware/integrated/ORDER.md](hardware/integrated/ORDER.md).
 
 | rev | state |
 |---|---|
-| 0.2 | 5 boards built (JLC, 2026-11). Synthesizer, detector, ADC, LCD, LEDs and USB all work with the bring-up firmware. A ~12 dB notch near 1.4 GHz appears on both boards. Bench tests ruled out the cell, leakage and the detector's soldering, and point to long stubs on the synthesizer's RFOUTA- termination and the detector's INLO decoupling (not yet confirmed) |
+| 0.2 | 5 boards built (JLC, 2026-11). Synthesizer, detector, ADC, LCD, LEDs and USB all work with the bring-up firmware. A ~12 dB notch near 1.4 GHz appears on both boards. Bench tests ruled out the cell, leakage and the detector's soldering, and an openEMS model of the layout reproduces the notch from the 22 mm trace to the detector's INLO decoupling (C22); see [board_em.md](docs/board_em.md) |
 | 0.3 | Generated, not built. Every ADF4351 and AD8318 support part is placed by hand at its pin, +5VA is a pour under the detector, and the router is kept out of sensitive areas. See [Rev 0.3](docs/rev02_integrated.md#rev-03-layout-fixes) |
 
 ### Firmware

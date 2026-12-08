@@ -339,8 +339,10 @@ Bench tests on the rev 0.2 boards (2026-11-17) ruled out the cell, leakage and U
 shows no deep notch. Rev 0.2 left the small parts round U2 and U3 to a greedy placer that kept 2.8 mm
 clear of the chips for the router. They landed 7-35 mm from their pins, and the router wired RFOUTA-
 through 45 mm to its pull-up and termination, and INLO through 22 mm to its decoupling. Both stubs
-are long enough to resonate in the band, so they are the main suspect. The J5 test (driving the
-cell from output B) should confirm it. Rev 0.3 changes only the layout, except for four added
+are long enough to resonate in the band, so they were the main suspects. An openEMS model of both
+layouts ([board_em.md](board_em.md), 2026-12-08) clears the RFOUTA- stub (it is loaded by 50 ohm at both
+ends) and reproduces the notch from the INLO trace: near 1.47 GHz INLO swings with INHI and the
+AD8318's differential input cancels. The model shows rev 0.3 flat. Rev 0.3 changes only the layout, except for four added
 capacitors (C35-C38), R38 for TP2, and C25 moved from ENBL to VPSI:
 
 - **RF terminations at the pins** (`rf_terminations()`): RFOUTA+/- and RFOUTB+/- leave straight from
@@ -396,7 +398,8 @@ MUXOUT threaded under Y1; both were moved before this board was generated. A thi
 found RFOUTA- still 8.8 mm and the INHI shunt R24 12 mm from its pin, Y1 with one ground via 6 mm
 away, thin exposed-pad paste and the ground pour 0.3 mm from the 50 ohm lines; all are fixed above.
 It also raised a possible cause rev 0.3 doesn't remove: each analog rail pour on In1 is 46 x 32 mm
-and could resonate near 1.5 GHz (estimate, not modelled). Rev 0.2 has the +3V3A one too, so it can
+and could resonate near 1.5 GHz (estimate; the openEMS model rings at about 2 GHz with a Q near 50, probably that pour, but
+the output stays smooth, see [board_em.md](board_em.md)). Rev 0.2 has the +3V3A one too, so it can
 be tested there: 100 pF from R5/R6's +3V3A pads to ground, and see whether the notch moves. A fourth
 (2026-11-19) found nothing that had to change before ordering. It found the 100 pF on ENBL instead
 of VPSI, three generated vias partly on pads, C31 14 mm from the ADS1115, the control lines on B.Cu
