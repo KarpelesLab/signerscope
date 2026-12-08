@@ -10,6 +10,13 @@ that theory with a 3D FDTD model ([openEMS](https://openems.de)) of the copper o
 
 ![rev 0.2 against rev 0.3](img/board_em_compare.png)
 
+## What changed between the layouts
+
+![rev 0.2 against rev 0.3: the RF stubs](img/rev02_vs_rev03_stubs.png)
+
+Red is the stub that was long in rev 0.2: INLO to its decoupling C22 (22 mm, now 1.6 mm) and
+RFOUTA- to its termination C4/R6 (45 mm, now 5.9 mm). RFOUTA+ to C3 is the 50 ohm line itself.
+
 ## Results
 
 | block | rev 0.2 (as built, `1d36dfe`) | rev 0.3 |
