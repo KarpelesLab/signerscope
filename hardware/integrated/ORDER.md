@@ -1,6 +1,6 @@
 # Ordering the integrated TEM cell from JLCPCB (rev 0.3, concept)
 
-The files here are **rev 0.3, not yet built**. Rev 0.2 (5 boards, 2026-11) works, but has a
+The files here are **rev 0.3, ordered 2026-12-08** (not yet received). Rev 0.2 (5 boards, 2026-11) works, but has a
 12-15 dB notch around 1.4 GHz. An openEMS model of both layouts ([board_em.md](../../docs/board_em.md))
 reproduces it from the AD8318's INLO decoupling, 22 mm from its pin, and shows rev 0.3 flat; the
 ADF4351's RFOUTA- termination, wired through 45 mm of trace, was the other suspect and is cleared. Rev 0.3 places and wires those parts

@@ -1,6 +1,6 @@
 # Rev 0.2: integrated TEM cell detector (design proposal)
 
-> Status: **rev 0.2 built (5 boards, 2026-11), rev 0.3 generated, not built.** Rev 0.2 works but
+> Status: **rev 0.2 built (5 boards, 2026-11), rev 0.3 ordered 2026-12-08.** Rev 0.2 works but
 > has a ~12 dB notch around 1.4 GHz, most likely from long stubs on the synthesizer's RFOUTA-
 > termination and the detector's INLO decoupling (not yet confirmed); see
 > [Rev 0.3](#rev-03-layout-fixes). The rest of this page describes the design as proposed. The
